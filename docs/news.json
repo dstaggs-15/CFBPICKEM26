@@ -1,9 +1,25 @@
 {
   "teams": {
-    "Jacksonville State": [],
+    "Jacksonville State": [
+      {
+        "title": "Louisiana vs Jacksonville State Prediction: New Orleans Bowl",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONzBac0V1eVFJUlh1bkFlSGNsbzYwTTBBSHZoNTlvQjlwRmJxZGcwZTB3WUVWTU9pSV9xNDRPNnVnVHU4bEhfZ2diZnVlc0d0UWpwRFQ5TmpGbktEN0Fsc1NQd2lEdWtZX2NacXkwV2dITzl3X3VJX0RvNmdQRzFMX3N1cFIyLW16akI1eDhHekplaHpQNWJoRmFGdXY3cmQ1X0g4MnkwZUxGR0s3Mlk4YVAzZw?oc=5",
+        "source": "College Football News"
+      },
+      {
+        "title": "Deshaun Davis named Jacksonville State defensive coordinator",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRDJJSWQzYU9nSGswYV9oUUZmTGNGaENyRWhpR3ZwZ1I4dUpTVjZPVEhEWkd4dThWZDJ6TVJNcVEwb1p3aTIyS2sxRXZMajJ1RGpNU2Z6REdTb3pQc2J0aDVjSlY0MFZBd3d6T0RqOW5TdjNNTmtVTTdwMVNKQWRpblo5T1FqYzdfTDI2QzdFTzFGd2Y3Zk5FZ3JTTGxHRnFVZmc4Q1h3bkhJMVVkaFhXVlJsQWVIeEZfS0tUNTByQmVET1pncTRZNHBJbkNMLWdhU0xLeXUxMVhJVW1DLWNyb3hWT1ZiZw?oc=5",
+        "source": "Gadsden Times"
+      },
+      {
+        "title": "Westbrook\u2019s Read Barber signs with Jacksonville State",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjFJcTlRZ2lvSHBfQ0JVN2xxM2wxV09tZExHTGhpYmRzU1ExUFRiOFdDdzdudzk3N201VHU0N3prNV9mbnpRU3lUcGgzZlF4UFZiQUVXeXR6cGhwZTcxY0dWVG5fWmVyM2JFbFozazVfZG9Lak9RRzJPRTBvRUtzQkFXamt6QjNZNnc?oc=5",
+        "source": "Gadsden Messenger"
+      }
+    ],
     "Liberty": [
       {
-        "title": "Liberty to Face New Mexico in Frisco Bowl on December 23",
+        "title": "Liberty to Face New Mexico in Frisco Bowl on December 23 - Liberty University",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkctM0VfU25wMV9kVUZGaUVOSWY4dmRMb1FBbkd0c3lQUVVSclVxaWNweDJLdmVWakZHR0tMbFQtLWFOOWgyaFlzN3lndWFvNlhpRXJqUmlCWE5kNXN3QmwzdUpUQnpKbmExNFM3RjlndHZ1MHlERGJGeHNBMzB6S0Vja3d0X2txQ1hZWTVhY3MtU2d3c2RDejBncEx4Z2wycU4xNzgzdm9tUQ?oc=5",
         "source": "LibertyFlames.com"
       },
@@ -13,160 +29,304 @@
         "source": "Liberty University"
       },
       {
-        "title": "Cause of death revealed for college football player who died after collapsing during game",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkNVNjNaTXduS05vSERaWHB6Z0ZZcTRWelh3VHFZSEJxV1V4dlFzY1BDcDBweG8xUHc4Q0hYTEp1Q0tGTzFieFBRLUY3WU82LUhKUXJxQ3J5YWNYVlJFTFkwZVUtQjhlU3MxU0dMUWV1YWlpd1pNbFdNV0NaSEJjdmlvbjA4U183MDNXTFB6amRyZksySDZrSW1nU01PWTVRVkJPM0J5MVItU0RnYWx2NEpVcFdfMlZRdXhZWU9ycU4tZGpHUUlQelhfZmxHUDjSAeMBQVVfeXFMUDNYcFVmR0JCWUIzS3dOb1dUQzU3UllrRXZ0SmNwbWFPZFZaYVdSYVR0MDFSOXhvRTlMMjA0akcxN1BDem1vT2MxN2VIaTBrTkpPdmZrbTViQlU1NEJySHRZMTVpNHpZVWxTM2JRZV84Q1BONG5ZdnlsNzlxenlxTTRmOGVlY1Y2U25xOTMwUWY3UXVaZ0RrYS1UbUQ3cVhDTTdsR2NUUXNhRkJCMzNBWHFacVRUT0phcHRqVjZmb0I0M3hDMUNUM2wtS29BVGllWVV3X2t2MEkzcjNEcUxXejdUeUU?oc=5",
-        "source": "PennLive.com"
+        "title": "Liberty Flames 2026 College Football Players Stats",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVhpZ1RmM2dqUGNLMzJBWUlqbWlmOWpBdGZ0emZfTkNvWWJKSVVvUkpkeXNBY25oNWozX1kyQUV0NkQ3WEVfTWVSaXdWZHptYS1QN01WaFp1QUpTVXVhX1laUFByQXlRTUdPZ2d2RnphWElHVV9kR05NRERlQzlGUGEyMENwZjh6eWE5YTgzaHZjNFZkdC1B?oc=5",
+        "source": "ESPN"
       }
     ],
     "Louisiana Tech": [
+      {
+        "title": "Louisiana Tech elevating defensive coordinator Luke Olson to head coach: Source - The Athletic",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnVwRV9tcWt4YWRMdmQtSXI0bDctbm92c05QTlBSU1ZmdnBkbDhidEMwMm5PR1pTd0w3VkJENEl1bThOdFpqNGpUS0dOYWRFd09PQXI3WmlwZGJQOXM5TXc3X0NtLVFHWW5tRzQxdEJJeU96eW5CRTFRc3NSNVpWY3l4X0RLeGt6eXhDZ19rdGxmQ3AteGlR?oc=5",
+        "source": "The New York Times"
+      },
       {
         "title": "Ryan Ivey Letter: Head Football Coach Search",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWhfMElCSXVkNHJDS3RXcEluXzVuS1lPajB3ZGk3bEhVYUY5dTZ0ZTMyWk1wVkE0V2xYWF91b19meE5TSlIwcGxVNGdwamxDSWlVLUhQNS1hXzJFRnhhaUF0dFFVZmRNcjIxaW1GWWFVVG55Vl9XTzM5ZlVOamc2UkNGTkI?oc=5",
         "source": "LA Tech Athletics"
       },
       {
-        "title": "New Mexico finalizing deal to make Louisiana Tech\u2019s Sonny Cumbie its next coach",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2lIbV9Ld3Foak5Va0F5am1tTmplTW42dFlmLXpMMVNKbEI1MXZ1MzBoSENqcUlHZkhYY3lqTDFfbWRSTU9vakV4WjlWTEs2RXNZV1BHOTRkZW1oR3Q0R1BFbXVHYnhVUXZMQ3RQazQ1WkpjNHVGWk1mREMwSFpfUTRFR19Oc1ZuNjROdXJRa2lQemRHc0hnRUFTcjJITUhiVEFXYVQzN1I5QQ?oc=5",
-        "source": "The New York Times"
-      },
-      {
-        "title": "Louisiana Tech Playoff Chances: What Louisiana Tech Needs \u2014 Week 14",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlVJRm02ZVV4QXo0WWkyQnY0S01Hc2IyVVdjZnctSllFWFg4Zk1hRVVFZVp2dDREY0IwUlZvbHZDN2RUck5lcWhZQVFCWldLM3FKR1ZxUUdObnVkOVRPSXlxRUpYZy12dDREalIyX2NlX0xSOUt2OWxjQ0c1MXAxNDZfYnJnUQ?oc=5",
-        "source": "A to Z Sports"
+        "title": "Report: UNM hiring Louisiana Tech's Nathan Young as next offensive coordinator",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUdTME91dzkzZHBvZnJCWk5PdHNmQ213cXZDVjFIck1jQXh5dDZoSWtqeExvX0NFTjRqTVJCRlhLcnRtMmZlVmVtdlJaWEdWcFZ4QTNUZkJRYS1iTURUUGlNVERscjNpdXdUczRSNWRfbktJVTJRcjdRN01MNDItZENVclpNSnNETmxzaE1pWThQbGtfYnVXMmVidDNuX3ZiTnRFMF92amh1SW5iMG5NeFllNTVxMEdzc2c?oc=5",
+        "source": "Albuquerque Journal"
       }
     ],
-    "Georgia Southern": [],
-    "Texas Tech": [
+    "Georgia Southern": [
       {
-        "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmNJZHUxWGNhN2YzV0dscnZVdDg3OVdYTjhUX3VScGRCYmpialJ4WENUX0U2d2hpMDMyTU5aSlNSUWoyX0pIcnBNaVZDWXNTOEswR0ZkRUJmelpvN1g3RUtpVkZTd2RBZXJESWlNd3dsMEQ1ck9hNWxwSHR1ejZFcWFiMHllbVlidEtuQmxCYWRfS016SG92aTZMdGIxSW13U202eWstUkVwNjZyaENCR3JCSk4?oc=5",
-        "source": "ESPN"
+        "title": "Toledo vs Georgia Southern Prediction: Cure Bowl",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNemhmb1daOXQ2S3pRNzRCYklqcEZiOXhHY0E4QnpyajFuaVRxQ3g1Tl84ZC1aTXlrT0NjbmE5UEJHcFhudEg1cmh5b21oREtjRDRBYlFIRE1TWlFDUm5CTndOYjJQdkQxaG5TdGNvSGlwUnpZODMxUDg0ZmhUdUJOQW8yNzRJZTN2OVRGX0pZbE9kcWo5blFYY1dwdFE0aEhtcVZ3?oc=5",
+        "source": "College Football News"
       },
       {
-        "title": "2026 College Football Playoff First Round Best Bets, Odds, Picks: Indiana vs BYU, Miami vs Texas Tech, More!",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPM19XMGNRSE9IczEzNldlbWFLb0d2eTRPRzJRNmltOTFOVkZueTlxZUJac3R1TEQyNDVfaHlfaG9zVzNRNGRKUmU2cHVYS2doWXB1ZjVrQTVLcE10N1ZCckZYRVNYeVNPUlBkZmdjakhwOWs4aHk2bXNMc3Q2a0kxTXhaOHZ3RjFSTE16aFpZWU9XQ203Z0pTZlhIajdWRjZyTUhER19sUWZQbHhmQ0x3VWdrRGJwdUJGUGlJX2tMZEpxWWtOMWR1Z1puUWhtbkRFMUtMdDlvcUdvblMxNFpHQ3BXWjN2NG1QZEEtSzNkdw?oc=5",
+        "title": "Georgia Southern Selected for StaffDNA Cure Bowl",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDFYYlZmek1rdGctYnpwYnNPbzljYlR0ZFNzS1YtQ0htejZGa0t0a2JjOE9OaVpBdDVYbXQ0a1FMR1pHWjVIM01LSlFsTGJPMzVjLWR4V0lsZDNja0tqeGV5MkY3YVhzbU5feGUxVjRabUJNcWtsYXVJUG9OUEtkNmhHdUEtc1lvM1VsdFlha01sUkhfSFktcA?oc=5",
+        "source": "Georgia Southern University Athletics"
+      },
+      {
+        "title": "Cure Bowl scouting report: Toledo football vs. Georgia Southern",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdUpOOGxDYzlrM3lIelNKNXV4c0VFcUlUZTJaV0Fhd3Q3SlU0Y0hGQ1c4Q3pRcFI5bXlwUkdrdHc5b3o0TXJORVRrU2x0MEdrdTYwWFZHdnpOX0daeDhicWtNdlNMd25wd0VqTUJCYUlzTnR5VlhybWxNYlc0MkMtXzhRTmhOMnZLbmdyejBOZ0c5aWVTYWVDeE9wVWpfbzE4bWNNQzRCTGxTWDROM1dzVXhTSDVWZzRpeW5r?oc=5",
+        "source": "NewsBreak: Local News & Alerts"
+      }
+    ],
+    "Texas Tech": [
+      {
+        "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHNwTzBLaDZRZU52TDVEeDNWWS05N3lDcTZ3S200RUxwU2poNGdQNTdGaEhEemdGQ3NuamotUWpfZHNici1ubW5GOFFEMFI0azU5eTdRREFNTDc4M3BKdDZsQTZPREszcW1HS0w3UU1HenFYQk5oRmUxVUQwekNteXlqX2dHeExiX2dkU21YUWZ6YjRGb3lqbkdHWVJ3TTh0Y3ltVG4wTk95NlRITmZHM3R6QjFNdXg0dmJaR19COA?oc=5",
         "source": "NBC Sports"
       },
       {
-        "title": "Texas Tech\u2019s College Football Playoff Ruling Raises Two Key USC Questions",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUtHUU1kVXVTVXA2SXNoQzZUT2E5ZnhQVFpyYnN0YmNqT0xHbXBEblhrMl9lUjVQYUtNRzJrbTNJUnNCMlZrU193Tnc2RHMzOTJKdDVtVllrM2wxcHFlV0wwQm9IdHoyWlhlNVh0QjliMXl2MkNuWEVHNjBOQVBjZ0k4VWlVMFd4dHNmMFlPMGxOMVdwSVRGTC1VQ01IbkdaWHNtSHgycC1XS0xRVi1Cc0JSWklTNGZXSkpraDUtQjUydw?oc=5",
-        "source": "Sports Illustrated"
+        "title": "Polymarket promo code CBSSPORTS: Land $25 bonus for Bears-Bills, Texas Tech-Miami, College Football Playoff",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNXFUWXJwRi00cTJGVVJRNFZHMGlaQXlnUkRjbEIwd19USC0yN2d5V3ZPdHVEOFB3SHNINXdCdjlzRGVvb08zelE2b0FYeFE0UUxqU0NEcDM5WUxUVmkyUVc5ZVJobW1MdFgzRmw1QWlLcG9NakVFdElMZDBnVG83THd0TFhySlNudHpVTHRBNnJYdjU4aHEyRXlqZDRITlEyQnAyY3RpODVEMG4tTnVaeHpJZVotZGFfTzM0eFFaWjFia0ZvNm5sTHZUOEd5MGVrbkFKUzB3?oc=5",
+        "source": "CBS Sports"
+      },
+      {
+        "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1l4MWJScTZETjlhbHZ5QkFOQkVRV21nTHY5LWlmSlYwU29rVnRucDFKRXltV09TblNjV09yYTJ1Si1zWEh2TDN4Wk01RUMtMXM4ZGt0bEhOMEFhNm1WVFBHMlV2RWJhdVROM3JYb1h5MGczSlh2WHVtZFplTDd3d2hJTWVaRkRUNWtsUWN0YmlZZVE?oc=5",
+        "source": "CBS Sports"
       }
     ],
-    "Utah": [],
+    "Utah": [
+      {
+        "title": "Wayshawn Parker says he has to \u2018make my name\u2019 after Heisman ceremony snafu",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1pRSTJHdnByYy1Mc2lhUzlhMTh4allGVDFYM3FGcGttLU5QVkNZVng5bnhEWDltRjBrb3RaMnFsa01OS291dGNVWlI3WnpVZk5ybjVHNHUzSThrZWViZmtwS0FXdy1VeXl6Y01JcFpUVU12cmFWQWxtQmhVYXZKdHVrVzNPbTJLVnc?oc=5",
+        "source": "The Salt Lake Tribune"
+      },
+      {
+        "title": "The money BYU, Utah can make from College Football Playoffs",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVXg3RUhQcFFpOWJld0g4bUphNGZzMENxRE1FcktKVTE4aXViNzBId25nWFBzcU03MmZzcjE3a2plbVVFQTdKLTFfdDU2SnZ4RU9EOTVUMWo3eXVvSncwTGRkRmM4ek05REFjY2wxUkpKZ2s3MXZDOVlVREtVdjNnSUs1Yl9hWms5clRKdXFB?oc=5",
+        "source": "KUTV"
+      },
+      {
+        "title": "College Football QB Power Rankings: Utah's Devon Dampier tops complete 1-12 list",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWhVNTlUZEdMdTB5SmVHeERSTTdYSzFvODk5SVV0eGtlQzd4QktZQV8xdS1EUkFJSGhKcXlkTjJDMXltU1F2aWNMeXpwWW5YcFczbFhraG94cTIyWE9wMk54dU8wVDRlQlNqSnR4ZG9USWxWSEVvY3E4czY3M21zd2JYVTUyR3FwRjNDRzJCS0Z4S1ZIY1BaZjl6VWJVUQ?oc=5",
+        "source": "CBS Sports"
+      }
+    ],
     "San Diego State": [
       {
-        "title": "Aztecs re-sign running back Kinnard, safety Green, punter Dorje for 2027 season",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb1g1ZHJua0p3emdXemk0RnpDbkNZVWw2Tzg5bzdtX1lFLXNKeEJPOUVySFc3R05YeGhiQVdZWl90YU5EMVhKSjZkS3hFZ2k5LUQwYl9ZZDRmNHdmUUloZEFGNEdPSnIyTl8yY3hzdmUtSHBxeU0zakdfX2FXSWFZdFFidW9SdDlmM2J5UFFGXzgyeXRnTTc5M1ZJMFRNNXVpWTFPS0NzTDlpeEprYVRDNUFXSFhTZ19iNTBnMFphdE91b0kyTEE?oc=5",
+        "title": "Aztecs football notebook: SDSU heads to Honolulu for Hawaii Bowl",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObEZsQnZjaHF2WGEydGlBNVZlYW1PSUlWSUFsTWVsT294YmxxczB2SllobGR3d1pIaUJydGxPMkdYV0hpbm0xcnp1c08xaFlaLTBSMFk1S0V6c1pwNDFRbHIxbnoxeHJBYnViSFR5Q3lSdEJPcHVsOGFKTHhxSm5IUUVjaHJWNVE5RUhKMGxWU2hIOWlKdGI3cGdyd2pIM25UTlVITlRzOFhZQVl3bWNzVnFB?oc=5",
         "source": "San Diego Union-Tribune"
       },
       {
-        "title": "San Diego State 22-20 Boise State (Nov 21, 2026) Final Score",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGZfMGE3a1kwaURMR3dacUpvRmFiR2JoUDlOS2FwYmxqeml1VzZFM2pITVoyeWIzQ3BjR1hNUGZxMnBMSTZtZGpFT3M4eElqd2dvaTZVbFNVWFNERWxMb0FWalhWNUlRbUM0N29ESmpoS1N6WVlwNHg4M3F0QXVIblJwX3FseW05Zm44?oc=5",
-        "source": "ESPN"
+        "title": "Jaylon Hawkins Named Consensus All-American",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3M3RllkMnliamhoTmprNElta0xnVllCQlo3a21FZTBUNEQ4cnNDQm9BdUVoWUs2cUdVSjA5Y01mbkdpSlBWY3NhUnhIMnB0ZDZ3VHZoaTF5bE0wR1VBckxqel84V1BjY0hZd1MxQVZ4c3k2bk5yelBudlRaYU5RcFZuUDZ3eE0?oc=5",
+        "source": "San Diego State Aztecs"
       },
       {
-        "title": "San Diego State's Jaylon Hawkins adds to historic All-America haul ahead of transfer portal move",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSFFfaHA5bnJYaXhuRlI4Mkt1U3AtOEJfNXpka0VyMWgtRmpNUXdqMjNyLU5ESTlYLXZReEdScEp3emU5Q29Qc0ZqbnZxYk9nWE03UFBWQm1mWWRDZlIwSEhRMG4tOXZEakdSZDBxZUdCeG5OVTRlWUhTVjByWjRMSDAwTThlcW5GSzBmdzBGYzFiMUZqbzhuZlVWRTZmVkVwcGlpOUczemdQWjlYajZFUHROQWYzLWlOSlBlQWg3YjQtNEIyWXp4dHRaZGQ5bFh6TWtXNWEzRFZlTUE?oc=5",
+        "title": "Jaylon Hawkins makes San Diego State history after announcing transfer portal plans",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdC02WnZRNDhFcVVTRGprX0haTzJrQlBIZ1dLal9vTG9CNlNmdWVjdXpLWmxreWw4enZnNEMyVGhQUUw2Y3d6cFVFMDdBYUFkcldxdXhUazBJR21lcEdFSk9UMzFId2UtVUFNNDg2RkFqQVFybU4xRWRQRzZVdVp1V3dtVE01WllQaGNncHZ1V0xmMGctQjBUVnZ3X0tFNUR3MFg5ZjA2MlNac3g1bm9pTmVvRDVRc0VWaW1SNFk3c3BXMlcweFlWWnR4WDQwMGhv?oc=5",
         "source": "Sports Illustrated"
       }
     ],
-    "Boise State": [],
-    "North Dakota State": [
+    "Boise State": [
       {
-        "title": "New Mexico Beats North Dakota State for Mountain West Championship, 30-27",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHhFRndjcWN5NkFGd1JXWVZNdkVmTU9Kd09GT3FsM1BucXBqMkZOanFqWVBWdXhUdGlIaENOSU5vbzdveGxOZXktOHNWVzNfUjctbTRPclJRNmYzeU1pd2FXOVVKV0t6ZUpMQm0yYWduNjZxMnpwdFJVR2FTSGFLWURybmNPOXpxTEUyMkNGMk5TYndXZWlQVVZrRzIzSGV1Z2tfRmFobld6QTAtRFJGWG5yUndYMk0?oc=5",
-        "source": "NDSU Bison Athletics"
+        "title": "Boise State vs Texas Prediction, Top Picks & Odds: College Football Playoff Round 1 Today",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdVZ5MlZfVzV1QWpSUDJHRXV2RHVDeVhjdzE5YkJFRGV6UjdIUWM2TW1MUXpPeTY0TnFYdlhhNVRlNHVYUEUzMDIyU251Yk5pVVZBQnZLb2t1TUt4V1BQMV9BNERMbGVKYTlYZjZPTUxfemlVVXJmRldyRDFJTUVMRzhVdlFSQzR2MlJnTzBFMHNCZGZxdEN4cGxteEloR2FR?oc=5",
+        "source": "Covers.com"
       },
       {
-        "title": "North Dakota State Bison vs Ohio Bobcats Box Score - January 02, 2027 - The Athletic",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGN3Y3pwOEFzNHdhc3FBbWFERzdPX3lSWnJBX1VCTENuRnJMN0t5TWV1VGpiVmRTQjkyalhCOXNZTUw2eFhHVkFYYTJXNV9HODc2RXhuWkNXY1hJWEV0N3U3M1VyenY3Nm1ncmJBTHNCRWM1ZDVsVXZycENwbVRpblR3R3lJRXBCVXk4bDlicjY3RGZqSWxrajU1Y0gydVJ5RlhMdUtCZ1VjUTRvUk9MZG5Yaw?oc=5",
+        "title": "Connelly: Breaking down Saturday's CFP first-round games",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2VCN0lJdE9yN2xsVWYyZjk1cFNvdzN0Yjd3LXFYQ19pdUt6RjZsR1RWM3JYbzZoQ09WMTVTUGU4VUxWb2RWOW9EZHBob0gxQ0dsUkRfbGdBTjVRZ1FDa3U0UG0wd29haTZxQkJlZ0RLVEJFU1hfYktPY0lrNWhqVjZkMUF6ZkcyWG5NYzNOYl83Q2RB?oc=5",
+        "source": "ESPN"
+      },
+      {
+        "title": "Which Texas players are hurt ahead of the CFP game? Here\u2019s the latest",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVVDT2xNMXJWWllMWmJNVEM2cG1RT1RhY05VYnBhakFoeC1UcXl5RjJMOElIRGNwYzluNXRQMVdWZjlYSWtxck51UXhvUHdnblZkWVhQNHlhcGtJVVdlT0Q0UmNraUZUMVNQcElMWjAtbF9JNmhocHkzcHNKYjhyS1Y2WnZZdGZ6TkEwX3gtOFRKb0VZQXZzM2tXcjNLRk1leUlpRFl5ZzRYcm9VbmZiNENWcWk?oc=5",
+        "source": "Austin American-Statesman"
+      }
+    ],
+    "North Dakota State": [
+      {
+        "title": "2026 DII football championship: Bracket, schedule, scores",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnVHOXl6M0p5b0p4VlFMQlJNRnRXNzNvSGE0ZzJjc1FPdk11UXJfOER4aGpNMExZeGhRODF4VVNjdC1aRG9ZNEZsdmJBM3A5TTE0NXhjWTZyYzFWVWhrSkdFZ3dKMkRtbU0ybkFWcWxadE04anByTmV5c2pKQXJxaTlFMDF3SGtrYmVOMDFsd0pveXRKMDdieVFiYmduNDRDUnFCOXhWa1hWSUs10gGyAUFVX3lxTE5xMUg3ZExCSnJJOENsLTJVS3JBVDRzaENiR2JuY2Y4VjhxSEx2aldxa1Fib3Q0bjc2QWEzVE5mU1pFaHZyN09ROWVtZmk0bUx6bnlEU3F3SHIySDFSUm1oMXpWeWx0ajNqbmhPQlE4MWtzZ0JJZnVxY2pFSVRZMHZkWG5Vb3NxMDVwT2hUUXRNWlVMOGo4VG5QRldob01tTnIxUVlqSldzR0N1TWpjY2tqdHc?oc=5",
+        "source": "NCAA.com"
+      },
+      {
+        "title": "Wake Forest Welcomes Matt Entz as New Head Football Coach",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMWw3OFU2UU9UclF6c1pqbGx0dWJ4eWt4MV9JejZNVWxCdF9yWFFQWkpuMEhpUjNVTlhpMDdfdWpHel9KekRNQlRSU3ZSSjNXZUU5VmZMUzA1cFRzUmpiTnEwVXJYQjZSbUF1YVRKOXZ5U1VSY25SWUN0ODRKWHFDZ1pZZVlUeTdGLWZzMTFZcmVTRkh6T2xreA?oc=5",
+        "source": "Wake Forest University Athletics"
+      },
+      {
+        "title": "2026 FCS Playoffs Semifinal Preview & Prediction: South Dakota at South Dakota State",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN2h6by1IVEU1dy1UM0U0MTVnM2VLSFBobUJyWmhIcTJ4NjhVWE9Pa3BISi1MMG1TakVSUTJSYldjSVExcjZlNHlmaGRRT1F1ZEVKMzNWUFpjdkw1aGFPUGt3LUIwaWFkYlQ5V0ZLZXRBTnZ5MzQ5SF9wZ1JpSkRLNXBoSjFRcXVvbUdrUnRSM0JMQko5QjhXUFpycTRuZUxtRW5KTTlSX09vbUt4clhxbUsyb3hESzNxODE0djhXRDk?oc=5",
+        "source": "Sports Illustrated"
+      }
+    ],
+    "New Mexico": [
+      {
+        "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWNPcjN5R3pXNGtfY2tULXhFZERNbjVJMy1kT1hxcWdVZVZoNDY3R2E3RExUbzBMdDZLZkp1clhFTzVXSXV3dHFmTTg5WUtPa25IT291cWZ4cHczb1ZaZmRyNndvRzZaU2h6dmJyRmVmd29ka2Z5anV1VE12elkxUkJ4ak8wVEZCdmtlcVc1UVlQN1gxM25zWVhTUHpxT3o0anYydG9iY1ZZWkszY3VTQWlhQm9Qc0dxb0pibVdqZ9IBxAFBVV95cUxQOUxscC1zWW9nZ2p0OExuUlcyYWJQaTZLQ0VKTTIydnpfVVZNRm1NajBsYVBRamdGdTU3cURVME1pcWxHVXVaZC1raHBCMEtUbVFiSnpXeG9OSEk2RWVubTNkOGlFNXVwTm1MMWNjYjZZQUM4c01FTU9uQ2ZkajRXeUxCLVpIMTZBRUZzVHFCU25EQXZsb0F6WjRRLTBhM2FTLXRRdy1tQV9GOWQyc1EwR3J0VXlWdjdQdXpZb3VDbDhxWHA1?oc=5",
+        "source": "NCAA.com"
+      },
+      {
+        "title": "Kyle Krantz Introduced as NM State Football Defensive Coordinator",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2VwQWJJdUpJT19aUzNtYVNhMW9EMV9kaExpZ1E0cHZ0eHZvNmplQlE4X08zaF9LUlJ4cGV1RzFZWUxqRnh0dFNsTU1PV1ZJWS0yUWdPWXlhbVJfS3FqTE5pZlNvY0pFbURYVUhnSHhhVl9CSXI1cEZObDlnVWNpV3dtMGd0VE5LNmVzMlJ2YkhVRTdzTGtrN29va0xDaDZ2ejN1Q3Z1QVRVaVRFZnBNSnZ3?oc=5",
+        "source": "New Mexico State University Athletics"
+      },
+      {
+        "title": "New Mexico not selected for College Football Playoff",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGN4ZTQ2UHFYN25IdkxZYTMyRkEzalFra3Y3WVlPaklLYk1EWTMwcjduQ0xDVlJ6MHN4STYwaTVFOVhhV1pBMGd1NzhkZ1VkR2dFdVN0Y3lnMTAydVBSX1FkM19VNmJhc01UdHlZaW1TS3VhRFZHWUhKWW9TZVpWT1N0RDNrVm5yNndXOTMzcVB1OHdGVkdGSFR3?oc=5",
+        "source": "Albuquerque Journal"
+      }
+    ],
+    "Wake Forest": [
+      {
+        "title": "Wake Forest closing in on Matt Entz as new head coach after Jake Dickert debacle",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0c4dWRfVWVCMDN6T3BXNFNOZGVmMEd0NE4xR3NHTTFUMWVHX2ZRYTdPZ2c3emxhQkliczdQZnBiaWg2VV9YandodFI4X2xyTWJsNVlDZzFCVnY3bUppcVhfeHlhWFZWN21JRklYc0N0WGd5OVRKbm5uSko0Tm56ejRFUlVYNkpkc1lXWXpxbDJxM3pvbWc?oc=5",
+        "source": "New York Post"
+      },
+      {
+        "title": "Ranking the uniforms of every College Football Playoff team, from Wake Forest to Texas",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmJWV21UaUVyZVRENExadFY2QlE0QlNzbmVEclhEVEk5X0pYUWZtTnhaNHhZVzBHNnBOUzNzUE1aLUFUUk5QVE9hclBOY0ZTb1VsbVJMT1h6RkdKWkM3amNjUTVuaUVOMGxaREZmZVExS2R4aks0WDVZMzdnREFYNXFKSzYwVUUydGRUWGhmVzU5dlFsbXJNU1YxSmIwRGpoMy05SW5QY1ExcXpvSVZyWVFCQUNMb0hHUUE?oc=5",
         "source": "The New York Times"
       },
       {
-        "title": "South Dakota vs South Dakota State Prediction: FCS Championship Semifinals",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHpSOGpqb2pZNHAwYVN0dVhyZ3FpeFJ5T2dUUEtwX2tyZ0tiN0hFNGNyZE5jdGo3bE1tb1ZGTUpuRjNOaFVuLWNLSVR0dFEzX1FSeXBqX0F5QlJuZkVwVEtmdFFSOXVZd3J3OGVtU25pamxPSTNrdHpJTnlNTnZTOVd6cXdUZVJZQml6dGFDSUc1MENIRHJwNXV4OFVDZHBDVFhvSVJ1UmhwVjVJaUk1MXlYOWlqUFV4Ui12RlRUaDVLZUozY2c?oc=5",
-        "source": "College Football News"
-      }
-    ],
-    "New Mexico": [],
-    "Wake Forest": [
-      {
-        "title": "College Football Playoff bold predictions: Arch Manning title? Miami, Wake Forest flop?",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2dUaTVYeUU4cTZnVWNsRFA3Y1ozcTRBWTdzTlE4QzZTWFdKOTlYb1VJYTMtQV94QVpEdnZxdjd3Zng5b1Y0VWVJQkpoSmMzUjhGZ05sN00wSTdDV1A1cERpUUlQN2FXTzAwRmdKb1dtVmV0ZFdMZDJETTlaWFJYbEtxckVVMG1raXJnZ1lKSFFkOUl0azdQYVhFOXM1TVlueDNoM2ktMkhkYm1PNEJ0M0xqaE9ibndRRi12VEVaWTJXVHhrY0ZYSVlRbUdmYlFpakJj?oc=5",
-        "source": "USA Today"
-      },
-      {
-        "title": "Jake Dickert Explains Why He Walked Away From Wake Forest for Michigan",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSThTaEJGRHdERzhTRElCT1BaZlY5MmREYzNwUW1lNU1tY2szenJkdHg0NFM5MTVHQXdUZ180NXVYRHFFb3JITi1jMlRjYjY1QkoycFRLZ1Z6TjVucEN6MHpENXk4X01GTTJKbHdYRmhIQWJoeG9DckZ2RVlHdlB5dFN3VTY1WVpxMlNhb0hvRUFneDdITVRQMnZ5NFpRWUE?oc=5",
+        "title": "Sorry, Wake Forest And College Football Playoff, But Michigan Needed Jake Dickert ASAP",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTIwRkNnS0N0ckphcDZ5YnExdGloVHZDVG9XSTJoeC15NU9rZ2ZCTlA0T05PdnQ0WVRiRV9HdUR4T0xuS0F2MlNQaHM0Qnh2Q2tvRWt5SHdidllMTS0wWm9WalNyVWV5VFdUU09DZjJ4ZkFhemdOeDZNQmxkcUlwT21Ta3A1Z1hEVS14Y2VCaWE0UklqX016UWxWTjRtbDZQeVE?oc=5",
         "source": "Yahoo Sports"
-      },
-      {
-        "title": "Jake Dickert press conference: Live updates from Michigan introduction",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHU2R2UtR0dCMnctVi1Db2pSc0liTGRpRUNQb0R0a253VV9FOUk3QUZrTFFSZ1BQT0ZRVXhJdU9EQU1DS1ZSQXhSSEdnN3A1OTFqNlVYUUtYSWc3dDFKaUxtaWZnYlM1bTZaRkJnb2V1SnFhRFl3cGt5R2g5RjlQbHY0ckJweFN0a2prVUtLbVF0Y2lFcWFmbjVlN1RNaFJBVXI1M2ZzWkExc1pLam1ZbmZiejFsVUtTQXNXWk1R?oc=5",
-        "source": "On3"
       }
     ],
     "Miami": [
       {
-        "title": "College Football Playoff says Texas Tech will forfeit Miami game if Thomas Castellanos plays while ineligible",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTTltT29kbFlTUE5GUWstcWE4bFB0anZxR0NSRUp1Q1NGekpfcHYxSkZvbzhyY2lJY01NV01oWGhmWHU5STFiYnB6Z2ZJOFpuUjhEd1dXMHVxU1pFbGtrNFdDb2lfUll4cDhqN1ZFT2xhV2xvZ1pvc0d2S0xMSWJONXkzRHoyLVBQN1pjbUJmRmdoYS1QaF93cVk4ZFZmXzZ5azlKdzFxQW1obWd2akptWG9hN3pOLTFXUlN4OExWcmcwTEszUzRHMGJqeC1wMlpHdVRlM2FkaGQ3YjVTMWNjODV3NGxqdTAzR21Da2JUMTZ0THg2TEdTQlNOZ0IzNTBfSkxoSzBtMVJjckxmUVpHZmFrYmdnbk0?oc=5",
+        "title": "NCAA asks for ruling on Texas Tech QB Thomas Castellanos after he was granted temporary restraining order to play in College Football Playoff against Miami",
+        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQUVhYLXhQTk1JWlcwNl9pc19IaHlUSVVxY2R5RGdYbEhoQ1VrWmJMT1ZHc3ZSWms3dVQ1YWhxMl82and2OUd0Rk8xbUxoQXlGYkhMUXV4MlJWa2RoQ2E0UUJPS1lNUW9iV1BFQUNmdzZRbmdaNG0wcGhTcWNKLU8teENwVnNUYThpcWVUNUVkQ0lqMmZqeFZqeTZVZXlLeFNsaHJCUUlEY1lvQVl5bXctaWNXUmYwTU9JeGJGaXVIS05OUC03RE1FVE05YW90RUo4SXhGdEZXYldzSC1ROXA5QzlySGpEbmlUa0R0MzRqYjU3ckFDSjh4OWlMOE15TV8xX2ZUX1pDNGMzUnhqcXl0UkJmMmZsS0d5Q1ZjcVhjdlMzWjBDQ0NQYXBxcm1DQTV4aU9aQWdXUDRFS0VQd3ExckVsTzFRekV4Zy1DeVdNMG5hbVdD?oc=5",
         "source": "Yahoo Sports"
       },
       {
-        "title": "College Football Playoff bold predictions: Arch Manning title? Miami, Wake Forest flop?",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2dUaTVYeUU4cTZnVWNsRFA3Y1ozcTRBWTdzTlE4QzZTWFdKOTlYb1VJYTMtQV94QVpEdnZxdjd3Zng5b1Y0VWVJQkpoSmMzUjhGZ05sN00wSTdDV1A1cERpUUlQN2FXTzAwRmdKb1dtVmV0ZFdMZDJETTlaWFJYbEtxckVVMG1raXJnZ1lKSFFkOUl0azdQYVhFOXM1TVlueDNoM2ktMkhkYm1PNEJ0M0xqaE9ibndRRi12VEVaWTJXVHhrY0ZYSVlRbUdmYlFpakJj?oc=5",
-        "source": "USA Today"
+        "title": "College football transfer portal live updates: Oregon State QB Braden Atkinson to enter portal after OC's departure to Miami",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNN3hpazBTZk5jTUIzV2dOckNQTVJKWS1MTUNjWXRCdDJzSmpCS2tYTk96c1l4ZUdrYzVvVFkxbElEV05hakNQLVdqM3V5bXA5M2lPTjJJamoyVmg4RFJSQ1lsYXRmS2dXNXVhaXlQSGExRnFmS0t0Z1BKX214VVRDS3laY0tIbS1kV0NMU2ZBTzIwX1hXRjdRSlpZU0RxdWJTQ2tUOVR2ZmVFby1SbGtFNi1udzJQeThtWnNoTWJmdnVsMElCZ0VFSzR5SHhWa093eHhfX2FzU0lSeWs0LWxRRWIySkxtcDdNZFF3NjdYQkladnNSdHZfWGFqMkdJOERNQWppTklRNG9aMW1uUTlpM09B?oc=5",
+        "source": "Yahoo Sports"
       },
       {
-        "title": "Texas Tech knocks off Miami \u2026 if a local judge delivers: Oddly specific Playoff predictions - The Athletic",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDJLV3JPTVF5OGdBR2NCMWhaemo4OS1vU3BWdnZnNmxyZ3U4VldrS0ZtRDdaTl8wNnlKNlUzN2NrenR2dHl1ZDVUYllmWVZXbFYtSEpIaU1ubmR2eGlQRktseGFQbzUzbTAxWWZhUlNiYmlDMDNEVUloS21acGllcWxFdXJCMWotOTUwVENJMERwMUhCOTFMNEp2c2hWaWxidmhtWEVPeFJZdw?oc=5",
-        "source": "The New York Times"
+        "title": "Meet Mitch Dahlen: Miami's new offensive coordinator threw deep more than anyone in America in 2026",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNksyTlkwOTBRcjc2WmlQU0lBZjBvejJhMkZPMmtYMFJ0V2RLUVI2ei14RFhrY2k1dnNzRGFqRnBaUldZVy1XOWdDc0d3Qm9VWFVWS1NLT2JOYTNvYUdlcTRkX052ZHRXX3pudFJQMloyX2xFMUhqdERQdUlKellWSXBleTl4Z0xuZFRZU0NTMTdBUEc0X2pyQ2tFUG9TUUJMN1ROZTVXWEFPZHZJMHJSWFJUenROeklpZHhOSzJkT3BUNUdQanBfVVJOYWt1WTRsRjVOczFEWGZTV2dWaTdGZ1RIbUhCTEQ4cVk0aGFpMzJSdTlXNEFsVHhkQ3JobHAyU3hYQXliSGN0OFpPM3lQeVFR?oc=5",
+        "source": "247Sports"
       }
     ],
     "Toledo": [
       {
-        "title": "Toledo to Face Georgia Southern in StaffDNA Cure Bowl - University of Toledo Athletics",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGRNMjQyWExqcEhseEdneVltVUM1VjZ3TS01dFBVbjJxb25keFVSWXpqYkhBckE0WUR2SkctSjBfMWhEN1ZqZWQ4NERWVktvRGIzeEo2WUxLeVRwaGh5UDBhQnVLblJUZXpCcUJ3VnhoU3ZDaWpENmtzaWVUNlJyYVk0Q2lnZi1NblBjUGIybVRqQmpVZXR3VzhqRWU5WTky?oc=5",
-        "source": "University of Toledo Athletics"
+        "title": "Cure Bowl scouting report: Toledo football vs. Georgia Southern",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdUpOOGxDYzlrM3lIelNKNXV4c0VFcUlUZTJaV0Fhd3Q3SlU0Y0hGQ1c4Q3pRcFI5bXlwUkdrdHc5b3o0TXJORVRrU2x0MEdrdTYwWFZHdnpOX0daeDhicWtNdlNMd25wd0VqTUJCYUlzTnR5VlhybWxNYlc0MkMtXzhRTmhOMnZLbmdyejBOZ0c5aWVTYWVDeE9wVWpfbzE4bWNNQzRCTGxTWDROM1dzVXhTSDVWZzRpeW5r?oc=5",
+        "source": "NewsBreak: Local News & Alerts"
       },
       {
-        "title": "Toledo Gets Bad News on College Football Playoff",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVlpSSENUQUtRWUpEZGFqdGhvMUtKMllJbU1PQnZtaVJ4a0JTdHpOQ2xfWU8tVDZjOEJ4WjVkTk85ZFRwZGx4bnlvWXdnTmdKSzNpMFRlWHdVV3F4amxWSXlfcGFQX0FTTTBVVFpXdTFGZjViT1hhQms3cFVpZC1aTGFFOE1GLWtWTV9wUGVvdEgwdWFPUHVqYXFR?oc=5",
+        "title": "Toledo vs Georgia Southern Prediction: Cure Bowl",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNemhmb1daOXQ2S3pRNzRCYklqcEZiOXhHY0E4QnpyajFuaVRxQ3g1Tl84ZC1aTXlrT0NjbmE5UEJHcFhudEg1cmh5b21oREtjRDRBYlFIRE1TWlFDUm5CTndOYjJQdkQxaG5TdGNvSGlwUnpZODMxUDg0ZmhUdUJOQW8yNzRJZTN2OVRGX0pZbE9kcWo5blFYY1dwdFE0aEhtcVZ3?oc=5",
+        "source": "College Football News"
+      },
+      {
+        "title": "Toledo Rockets 2012 College Football Players Stats",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2lkdTJkMlc5aWI5SDJMMkJUa05LV01mbUs1NXlqVktoXzNPQWFjSC1Wa0ktYl84dnAxTWllLWpYVkwyMjRtT1RTY2RPNHNtUUFZY2Y4MWY0MzRsLVZ0Yk1nM3hBdVUwOFRSekpuOUNYYzFRZWJkb1VjSFRsRGNwOWRXYy1jRHJrMGZ3QThSUnpZSU4xWGQ1M3M1T2g5S2ps?oc=5",
+        "source": "ESPN"
+      }
+    ],
+    "Buffalo": [
+      {
+        "title": "University at Buffalo Bulls fans: Find all of our latest college football coverage here",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcm1WQ1Nhckg0THgxaXVja3dOY1pyc2ZqZ0ZOSmJRZzhLQXhSTTZlUmJ5a2wwRkgwcnNZMUtRSGpOa1FndWZNaTN2djJJNDcwMGQ5Z1dqaV92ZFFUcG45TEtXbjZaYk1kVG15LVI5cU9zWV95eDk2dTVaanVZSlZWTkRIQVducXJaR254YTNMMlo5OHdNdDg2NmYtNmo1RWlhT1E?oc=5",
+        "source": "Buffalo News"
+      },
+      {
+        "title": "Buffalo vs North Texas Prediction: Frisco Football Classic",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVkR2ZkwzY1QwbEVjeXhpaVJqS3E1Qm9BMGFDUWQ0ZXByZlk4SEZjZk4xenpfeDVVZjJSd1RSWjNUQlpsNG5xSGNLU0NVZWJla1NIVnA2UlpwWTVORUthZVh1V2toTnJYbzNGQVhVUW4tRjFhWWZQMkt4Tm9RSlQ1RmFiN3FJVXo2X0R1ZjNLUlFyejFaTHVZYnU1amhvbHM1ejdjaHJ4TGRYakFrLTR2LQ?oc=5",
+        "source": "College Football News"
+      },
+      {
+        "title": "2026 College Football Bowl Game Picks, Projections, Odds, Best Bets: Alabama vs Cincinnati, More!",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYTJqT0ZiaUh3V21ZWk1INDdFLVkxdkFybDdNZnRHb3dMMHlpbjRWazlUaEJkdWMyTkp4c1VOQ0NaWTBQd0tEY001R0pjenI4UzJhNWQ4UGQ5bURLSXVGQ09UXzYtSVVuc3dMS1lpOHN4dkdmVWQ3R2JzWV9LSHp0Z19MZWpCT0VtMGo2TmZFemt2UVJWa0pyNTFadWRpOEowMENLUUdpRGdfSDlhVFNBQkh0THN4T2lsWXNGeHI0cXMwMWJ3S01sWFdGNG9JZVVhU19QaGF2bXc0aGF1SDlKUHZFTHBoX2E2Z1E?oc=5",
+        "source": "NBC Sports"
+      }
+    ],
+    "Texas": [
+      {
+        "title": "Boise State vs Texas Predictions, Picks, Odds: College Football Playoff Expert Best Bet",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEJBNE9JdG15eTZGVzl4MGNiQmZEaXViY2dqWGhGODBUb0NQaFU2UmxLaHBVN3Z3ZzRZaXMxWlFEWkNtNUtHc1kxWGtYVnJzOHVqUEMycElpMHQ2d25hTDFwQ1RIV21aTmdXRlhTOW1WWXdPbHYyR093ODFVUXdXejVvU2VsY0djZHFsM1lzODBJWlVsbngyNXRjdTVBelFkTGJyRFlkVDFlX253Z0ppenUzc3NUUF85TTNXYWJSUC1oc2NnNXl4WlQzUGRSMXl3Um1zeTNqal8?oc=5",
+        "source": "Action Network"
+      },
+      {
+        "title": "How to watch Texas vs Boise State in the College Football Playoff today",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUNqa0RJSjEtUDY5Zl9JOFNQbmdJME1jUUNRTktNVXhHTm9adkUySnVXS3NuQm9Wc1ZQU3hvc1J2SzN6YU9oZWh2d0JORFRSaE1YX3lKTU52Qy1WX2d5UXBqU29ER1pIaVYtclhoVUwwV2g4U1k0WFZlNU1tTXl0S05IdXdRSUtIcmhWOXVLMl9GY3FqSUVR?oc=5",
         "source": "Yahoo Sports"
       },
       {
-        "title": "Toledo football loses offensive coordinator Cris Reisert to Georgia Tech",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRldMSkFtMk40LXFWbGlFei1IUDJ4b185UjJpZ01wXzJveDNtbmpKV05Bckpza1I2bEJ2NElmbkJfZUI0VWNHSmlLUnhOajFKeEIyZ1dnSVM3WHJ0a1dUd09SZEJmaGlpMm05OUJRRklZT2FVS1I3VnJ1TEJQdlhFeVZiOHFQMnkxZGtJSTM4Rk9UejNKMnpya3BNZndqb19lTjZzVERtQVVNTjA4YXFOODdlT0pNMVFvay16ODRHdnp1TnY4QlNxWUVadUZ0Q0tIQVZ5Tg?oc=5",
-        "source": "Toledo Blade"
+        "title": "Boise State vs Texas SGP Picks & Predictions: College Football Playoff 2026",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1NyWFgtSHVIa2RCOFZqVmRMS01TRm5EaWlkQzg0TEE4WUVUQ2FEVF9wN2dLRnBPTFBJcVM4X3RiT1oxcmVnSm5oX3pZU0tlYUhJWnVZbUFNcGNvdlpxUE10WFEyc3FXRU5HZWxfcmdCN3ZZOHRzUlo5dVJBQzJEbTFIR1c2eGJMbi1FWVBhN190cjRRcW0zZlJ0cjJaTzBLdHQtaFF5dHRucFdOV3RCd1B1QWtDcUNNejZLdVp3?oc=5",
+        "source": "Pickswise"
       }
     ],
-    "Buffalo": [],
-    "Texas": [],
     "Georgia": [
       {
-        "title": "Way-Too-Early Georgia football 2027 schedule predictions, scores",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNzJDRGlMd2IybVRVcVpjSFdSR3ZMa2o1ZmV5QzBJeXplOEhXWGFkUGt1UDlfb0hVSkhkVDY4ZTliQnEwUHA1bjlDRmRHNllwUzVVR1pqZUstTjB5Zm5OWVpPN0ozYlNUdmx4bU5uUmVqLXhZbC0zZV9OR2E2by1mNHhPWlBTbms4S3B5eW9RNVZWby15bFNfUG1IR2NxRnpDYTAzQnZrX0ZxU0ZkU245dk9tY0pxTUprdjBzNEZSek1SYzJyVDRPM3hWdVJhQnRZYWpOcUh4WQ?oc=5",
-        "source": "DawgNation"
+        "title": "Georgia vs. BYU: Peach Bowl preview, odds as Cougars advance to face Bulldogs in College Football Playoff",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX09UamRhdGNhYmExSV9UcGVPM0pfLUV0LVNtUzBpaWdGUzlTZVVFc0JIbGVmWHJvWG1mSUhaY3RLSkZrUlliT2FEQkRUdUpFT0lWc0J0SWRna2RkNGEtQWF1LVVFdS1mSjlRT05YUWYydjVIZEh5YVgyOGpRQkgtZDg2bVRicFlXZm9KZEgyNlFHdGhaZVlvNldyWEtlYUJLT1dWRkRTNmFvVWJoeHc?oc=5",
+        "source": "CBS Sports"
       },
       {
-        "title": "Rece Davis Admits He Was Wrong About the Best Team In College Football",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGI1aUM0cVRaeW5CYndPR2lkbkVMczd3eGRKalNpaXdVSjE1RHUzbjFMZTBPaHZMZjZhYVNNVklhWC1TM1lGSW8tdGc0QWVrNkFwZnl0UjNtLTFUT2Z4OVctbEd5ZnpIZ1hsNVhyZklHSnEyUXVLcWhqbUUxMVhicnBybmFHcVVxdm9hNFZOZllrN2RqakM4Ny1nZDhLWVhPckVCRlln?oc=5",
+        "title": "College Football Playoff coach confidential: Is Georgia unbeatable? Biggest sleeper? - The Athletic",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaXlPNEo5c3BZYVhSRVBSbFRBNy1HRVMtUzhNUDl0QTZWa1p2ei1nTVVyUEtvU1FGT1RrOFhPS3E0SHFvajV5ejVad0syenQ3alF0Y0JWcG5EUVJ3ei1iVnRueEFRNGZLNjVDd25QdmxVY1ZzYy1IY09BN1ZTc2tyc0xRMm01dExKeElBNEtoR0VGa0p1MVp3amE5UEhJLXVRZVY5SnZTTWlzU2pwX0pJ?oc=5",
+        "source": "The New York Times"
+      },
+      {
+        "title": "2026 College Football Playoff Best Bets, National Champion Picks and Predictions: Can anyone beat Georgia?",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNejRWX20wZi1Uc3lGT3BCYy0wQ2VBYTJIYTF3c1hnZmlpdFUwbXV0YldOZmc5WTR3cHhwbWYxOWxhMDlyX0VjMk5waHJiTWdjZlJ2aExVd3F0TU96OWxNM0k3S3pHcERfUU5hRmx4dmhoemlKM3UzeE12N2wtY0luRzFPT2VOaVF5QWEzUExUak5GdEZFemMwRUNDem15cE85bDJ3Y1ppUHBjeGxLRTAzaDF6M2syN2F6TDIxMFlvZlRwaEhya0RXX2Q4NG00b0NlUnNpZVdKeXBMNDZM?oc=5",
+        "source": "NBC Sports"
+      }
+    ],
+    "UCLA": [
+      {
+        "title": "Evaluating UCLA's Backup Quarterback Options for Next Season",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNnpMdW1pcng4STdMZjVoYmdBOGxZX2VKdGR6Q2tUd0VCcFBKUzRXNHVoMEo0YWRuOTI5clk4S0xwZ0RoM2U0dXJlamhIWmdtNG9teGNqUkNhZXVYVlRac05YSDk4ZzdRSFQzNWIzVXQ2c2NvUmRac1JwOHM3WFNZNFNLbw?oc=5",
         "source": "Sports Illustrated"
       },
       {
-        "title": "Rival coaches think Georgia quarterback Gunner Stockton hype train is going to be off charts after CFP",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2dnUUlVZEdzel9Kd1RlRXFBRFAwbnU0RHNGRWtiS2FsT19ydHdIN3FoMmd4RFNjOWFEZWZkMWVueWtHOWRrb2g1eV9BUzZBempnVXhYZHhlaGN1eWRrY0hWdG1vdzFScnJnWDlxMHcxVXl1UDktUTJ2S1VNczZCcEtfYkZic1FyQ1FYTTdybVN3aXR1cmZGWVltUkJoLXZkRDFFX0NpcG4?oc=5",
+        "title": "UCLA Bruins QB Announces Transfer Portal Decision Before Sun Bowl",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPekxnRjhxazdmNlJWenJtaW9lVG11cjUxTGJPNnN3dEx5SjdtZTdlUkl6UkZ2Q2FXTjE5ZVlVRTN2Yy1EdGhYdXhaanJSZkM4SkxJZmlVQ3d1T1V6YmpKLVlFSW1FS1Jfa3FCejBaTjg5Y3U5bjVSWlpWczl5SzhEc1phdFNGTERRQTFDU0UyVFF3WHZpN3VpN2RqaW1oTGFw?oc=5",
         "source": "Yahoo Sports"
+      },
+      {
+        "title": "UCLA\u2019s roster remains shrouded in uncertainty heading toward Sun Bowl",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0RJZTdnbGZGZlRGZG5Bd1NuaThhMWp4MWM0RVdhMy1fN25jbzZzQTBja3VmSEtHMTc5WlgteUlPNDF3bURHazhWQktWb1VUbmpfSW9kaHhyZlpfd3J2QnFERXJBU042NmlJU3VBSGVCZmNDZ05tT3hNdnJLRWZLZE53akkyTF9ySnZnOGY1THMtTFFmbndtckYyM0Judw?oc=5",
+        "source": "New York Post"
       }
     ],
-    "UCLA": [],
-    "Indiana": [],
-    "North Texas": [],
+    "Indiana": [
+      {
+        "title": "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHY3cTB0RzJLYmJ5NWdqX1dGTHZwWE0wTHJXeUx1b0NvOU1hc3lpN1F5dlVNYzFlYlctd1p2TG9GR0plYnh3Z0p1NVhkRklxb2NYX29SQ2RRUVRCNWEyc1VfSUMyNzhXWmtMWXRsa0dWT0c0TGlzVEgtaXN2VGUwNzBJcENKMnFQY0c5cHB0amdiMlE?oc=5",
+        "source": "ESPN"
+      },
+      {
+        "title": "Indiana and Curt Cignetti Went From Playoff Darling to College Football Villain",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkVSZTVXc3dFdTg4ampKQmVWNHc2LXhyRXVFNlpyWE1iSFBJS28wYlV1Z0pZWHVXMkV2YnFNNlg5RmpGa3dXd25aendsYTdyOU1ralNGbWNMOTMxX0F1Y2ZlRklBbVFzcElnMmVoRUJSbk5FLTY3My1xQmZNSzJZOEF3blN5X1JFWnFGWWwtUTNsQlRfemZlSml6QnRDU05uRUFhSnZEWGROdDVmRlI3aEJBS2VyQ0U?oc=5",
+        "source": "Bleacher Report"
+      },
+      {
+        "title": "Bear Bachmeier, BYU score historic CFP win vs Indiana; get Georgia next",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbThtejE3d054UzRYTVl0Q2JUSHMwcF94eGZ6VFJhUEZDS0tDNXhHUW5DY2hGRERYT1FzY0RDM0hyMFo0Q0JneDlmbHVPSVY2TmdKZzRySDY1MjJIR08zUTdqeS1RSFN0NFdEVmVKN3M3UXF1NjlfeUtydmF6Ym5maFNDMjcwcEZDU3Q5aEdpZHAxVWlmeWlKbmkwYlZkVDUwWk10TUNKdVFLV20xdVVwNkhneTFQUjZGSUNwNDNIei1uYzB3eXJDVV9oVzgta3pUZDZQby1UZExRRlRkVW9DcEliRC1YalVVaG14ZG5fRUR5cmZ1TFVoRzRNUGlNMWRHenVLTUp1Y0dTcENM?oc=5",
+        "source": "USA Today"
+      }
+    ],
+    "North Texas": [
+      {
+        "title": "Houston reportedly set to name Matt Mattox from North Texas as new offensive line coach",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlJmdU92cjJweFQteEgxUkh2Y05tTURwdnFvaUx5eDRHUFd4Nm40LXg5UklRZmhmX2R6d1M2SVdsdW9hM2k5RXJ6cGQtYzBBeElkN0NiTFF6cmdGbGVrTDNSQ0ZtZ3lJOHFERHB4d2dVSV8wMklSMVFGNXQ3RmM1WlF0WVVlZFE3VXRUbFY3bVRTdWF2S1ktZ3dlVldxTWVZeC00Yy1hZE9jWlBiQTl1SmZFdWYzbEhxM3NRcXUwOWQ3eGxidS1n?oc=5",
+        "source": "FootballScoop.com"
+      },
+      {
+        "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0o1QmhHLU5mMHRvNWxjSDNSMXkxbVZPaktEb05Vb3JQRDdyZFN2S3ptc2s5Mkp4VHRoSDJJcDByNEQweHhUS09rN3otRWZzMW5rUHlnVlVHTF83VXowWWFZVjFOOTBZVnNNaW1JcVpDenN6XzJ6ZS10MU1oUlJGbHM5eDVmLVFX?oc=5",
+        "source": "ESPN"
+      },
+      {
+        "title": "North Texas, Wyoming shift 2027 football game to season opener",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkQ3emZ0YjRrM1pQV0lrcHpHWG5RdWQ3TUpsTl9nX2dUU0JGcFRIRjVPU19acDhBNGh4cjZOU09LZmJ2OFFQQU9CSnVzWVZKQXF3OWdJbGg3dTNrUERmaUMtTm9WLXRUbEh4Y3VTTkJxWGU1S2t1QS1JSVVNcFpMUmtMejM1YXVEQ1J6SHBfb9IBlAFBVV95cUxPTnhrOXZPOEJDX2ptWUc1SzR3QmFRRW0xQmFOX2FfZS1zbkNELURmOEVYOWJUZGktanNVWkpjeGd3d0FCdEg0QlQ5RUg3TDVUa294aGVoYlQtVUxwS1Fsak5EUHVmejhmSmpJaENWdWUxYkZEUXh5Z3ZzWDU5QzZrM1RRMDJINEFZOHJvNVRSTEV3anJ3?oc=5",
+        "source": "FBSchedules.com"
+      }
+    ],
     "UTSA": [
       {
-        "title": "Traylor, Pernetti make case for UTSA in College Football Playoff",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1FoSHVNVkhzRE5oWFpuTEEyeG5naGloZzZmSUI3WWxGRzlBTWduYktWdndLOUFJelN6djVuWk9iZkVMWmYwbU44bFFpV3N4aF9wdVhxelpaSnc5My1ubmVhZE13QVhmSHYtMDVfRHBKT19tYVpaY0pabWRMTVR4ZkUzMlB6WmhsZWhnNW1JUVVVTTZsSkhkS09ZNV9GUV85aHc?oc=5",
+        "title": "Air Force vs UTSA Prediction: Armed Forces Bowl",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0pIVWxsSUZ1eWo2NHlMNFNzS052S1hoMGo1UHRIYTM5a3ZCTUZLUXJqR21SenFpRTZ1QzJnZzJWZm1Oc3E0S2djMkdYeV9CZkZhVUNHTjV1cWlTNGUwNUZ4T0czMjVIMUJyZ0h4amtsbHE3SlpEbmU2YjlkdllYYzZHSE9uSUE4WHdYc1hHZWxWM3NjeTFmb1RR?oc=5",
         "source": "Yahoo Sports"
       },
       {
